@@ -21,7 +21,16 @@ This project is a fully functional interactive quiz application built using HTML
 - `README.md` – Project documentation
 
 Screenshots 
+## 📸 Screenshots
 
+### Quiz Start Screen
+![Quiz Start](Screenshots/SS1.png)
+
+### Question & Instant Feedback
+![Question Screen](Screenshots/SS2.png)
+
+### Final Score & Completion
+![Result Screen](Screenshots/SS3.png)
 
 ## Notes
 - This project is built for the CODTECH Internship Task-1.
